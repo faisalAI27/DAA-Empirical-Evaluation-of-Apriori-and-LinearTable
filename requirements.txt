@@ -1,0 +1,3 @@
+# Core mining algorithms use only Python standard libraries.
+# Plot generation uses matplotlib.
+matplotlib

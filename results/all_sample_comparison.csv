@@ -1,0 +1,10 @@
+algorithm,dataset,used_transactions,min_sup,min_sup_count,runs,avg_execution_time_sec,avg_peak_memory_mb,total_candidates_generated,total_frequent_itemsets,candidate_counts_by_level,frequent_counts_by_level
+Apriori,datasets/sample.txt,8,2,2,3,0.000189,0.005325,12,10,"{""1"": 4, ""2"": 6, ""3"": 2, ""4"": 0}","{""1"": 4, ""2"": 5, ""3"": 1}"
+LinearTable,datasets/sample.txt,8,2,2,3,0.000209,0.005692,12,10,"{""1"": 4, ""2"": 6, ""3"": 2, ""4"": 0}","{""1"": 4, ""2"": 5, ""3"": 1}"
+VerticalApriori,datasets/sample.txt,8,2,2,3,0.000165,0.005753,12,10,"{""1"": 4, ""2"": 6, ""3"": 2, ""4"": 0}","{""1"": 4, ""2"": 5, ""3"": 1}"
+Apriori,datasets/sample.txt,8,3,3,3,0.000138,0.004692,11,7,"{""1"": 4, ""2"": 6, ""3"": 1}","{""1"": 4, ""2"": 3}"
+LinearTable,datasets/sample.txt,8,3,3,3,0.000152,0.005058,11,7,"{""1"": 4, ""2"": 6, ""3"": 1}","{""1"": 4, ""2"": 3}"
+VerticalApriori,datasets/sample.txt,8,3,3,3,0.000114,0.005119,11,7,"{""1"": 4, ""2"": 6, ""3"": 1}","{""1"": 4, ""2"": 3}"
+Apriori,datasets/sample.txt,8,4,4,3,0.000104,0.002800,7,4,"{""1"": 4, ""2"": 3, ""3"": 0}","{""1"": 3, ""2"": 1}"
+LinearTable,datasets/sample.txt,8,4,4,3,0.000101,0.003166,7,4,"{""1"": 4, ""2"": 3, ""3"": 0}","{""1"": 3, ""2"": 1}"
+VerticalApriori,datasets/sample.txt,8,4,4,3,0.000087,0.003105,7,4,"{""1"": 4, ""2"": 3, ""3"": 0}","{""1"": 3, ""2"": 1}"

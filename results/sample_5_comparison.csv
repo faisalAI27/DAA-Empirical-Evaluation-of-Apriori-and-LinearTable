@@ -1,0 +1,5 @@
+algorithm,dataset,used_transactions,min_sup,min_sup_count,runs,avg_execution_time_sec,avg_peak_memory_mb,total_candidates_generated,total_frequent_itemsets,candidate_counts_by_level,frequent_counts_by_level
+Apriori,datasets/sample.txt,5,2,2,3,0.000122,0.003342,7,7,"{""1"": 3, ""2"": 3, ""3"": 1, ""4"": 0}","{""1"": 3, ""2"": 3, ""3"": 1}"
+LinearTable,datasets/sample.txt,5,2,2,3,0.000125,0.003708,7,7,"{""1"": 3, ""2"": 3, ""3"": 1, ""4"": 0}","{""1"": 3, ""2"": 3, ""3"": 1}"
+Apriori,datasets/sample.txt,5,3,3,3,0.000109,0.003342,7,6,"{""1"": 3, ""2"": 3, ""3"": 1}","{""1"": 3, ""2"": 3}"
+LinearTable,datasets/sample.txt,5,3,3,3,0.000140,0.003708,7,6,"{""1"": 3, ""2"": 3, ""3"": 1}","{""1"": 3, ""2"": 3}"

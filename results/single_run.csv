@@ -1,0 +1,2 @@
+algorithm,dataset,total_transactions,min_sup,min_sup_count,runs,avg_execution_time_sec,avg_peak_memory_mb,total_candidates_generated,total_frequent_itemsets,candidate_counts_by_level,frequent_counts_by_level
+Apriori,datasets/sample.txt,8,3,3,1,0.000167,0.004692,11,7,"{""1"": 4, ""2"": 6, ""3"": 1}","{""1"": 4, ""2"": 3}"
